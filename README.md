@@ -82,10 +82,6 @@ _Cifras visibles en GitHub el 30 de noviembre de 2026._
 
 ---
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pablo-manuel-fern%C3%A1ndez-velazquez-715169385/">LinkedIn</a>
-</p>
-
 ## Actividad en GitHub
 
 <p align="center">
@@ -114,3 +110,7 @@ _Cifras visibles en GitHub el 30 de noviembre de 2026._
 | [VueJS](https://github.com/ProfitCoder/VueJS) | ![Estrellas](https://img.shields.io/github/stars/ProfitCoder/VueJS?style=flat-square&color=7c3aed) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/VueJS?style=flat-square&color=0891b2) | ![Último commit](https://img.shields.io/github/last-commit/ProfitCoder/VueJS?style=flat-square&label=commit&color=312e81) |
 | [JScript](https://github.com/ProfitCoder/JScript) | ![Estrellas](https://img.shields.io/github/stars/ProfitCoder/JScript?style=flat-square&color=7c3aed) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/JScript?style=flat-square&color=0891b2) | ![Último commit](https://img.shields.io/github/last-commit/ProfitCoder/JScript?style=flat-square&label=commit&color=312e81) |
 | [PHP](https://github.com/ProfitCoder/PHP) | ![Estrellas](https://img.shields.io/github/stars/ProfitCoder/PHP?style=flat-square&color=7c3aed) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/PHP?style=flat-square&color=0891b2) | ![Último commit](https://img.shields.io/github/last-commit/ProfitCoder/PHP?style=flat-square&label=commit&color=312e81) |
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pablo-manuel-fern%C3%A1ndez-velazquez-715169385/">LinkedIn</a>
+</p>
