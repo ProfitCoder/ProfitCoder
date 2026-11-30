@@ -33,7 +33,7 @@
 ## Habilidades
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,vue,vite,php,java,py,mysql,firebase,git,github,linux&amp;perline=7&amp;theme=dark" alt="HTML, CSS, JavaScript, Vue, PHP, Java, Python, MySQL, Firebase, Git, GitHub y Linux" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,vue,php,java,py,mysql,firebase,git,github,linux&amp;perline=7&amp;theme=dark" alt="HTML, CSS, JavaScript, Vue, PHP, Java, Python, MySQL, Firebase, Git, GitHub y Linux" />
 </p>
 
 | Área | Qué practico |
