@@ -67,9 +67,20 @@
 
 ## Actividad en GitHub
 
+<p align="center">
+  <a href="https://github.com/ProfitCoder">
+    <img height="165" alt="Estadísticas de ProfitCoder en GitHub" src="https://github-readme-stats.vercel.app/api?username=ProfitCoder&amp;show_icons=true&amp;locale=es&amp;theme=tokyonight&amp;hide_border=true" />
+  </a>
+  <a href="https://github.com/ProfitCoder?tab=repositories">
+    <img height="165" alt="Lenguajes más usados en mis repositorios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ProfitCoder&amp;layout=compact&amp;locale=es&amp;theme=tokyonight&amp;hide_border=true" />
+  </a>
+</p>
+
 | Repositorios públicos | Contribuciones en el último año | Seguidores |
 | :--: | :--: | :--: |
 | **21** | **962** | **6** |
+
+_Cifras verificadas el 30 de noviembre de 2026._
 
 ### Contribuciones por mes
 
@@ -88,7 +99,7 @@
 | Oct 2026 | `██████████████████` | 248 |
 | Nov 2026 | `████████████████████` | 280 |
 
-_Datos del calendario de GitHub al 30 de noviembre de 2026. Cada bloque completo representa aproximadamente 14 contribuciones._
+_Cada bloque completo representa aproximadamente 14 contribuciones._
 
 [Ver calendario de contribuciones en GitHub](https://github.com/ProfitCoder#js-contribution-activity-description)
 
@@ -112,9 +123,9 @@ _GitHub muestra un lenguaje principal para 16 de los 21 repositorios públicos. 
 | Repositorio | Estrellas | Forks | Último commit |
 | :-- | :--: | :--: | :--: |
 | [MovieFlix](https://github.com/ProfitCoder/MovieFlix) | ![Estrellas](https://img.shields.io/github/stars/ProfitCoder/MovieFlix?style=flat-square&label=%E2%98%85&color=7c3aed) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/MovieFlix?style=flat-square&label=forks&color=0891b2) | ![Último commit](https://img.shields.io/github/last-commit/ProfitCoder/MovieFlix?style=flat-square&label=commit&color=312e81) |
-| [WebbApp_for_Notes](https://github.com/ProfitCoder/WebbApp_for_Notes) | ![Estrellas](https://img.shields.io/github/stars/ProfitCoder/WebbApp_for_Notes?style=flat-square&label=%E2%98%85&color=7c3aed) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/WebbApp_for_Notes?style=flat-square&label=forks&color=0891b2) | ![Último commit](https://img.shields.io/github/last-commit/ProfitCoder/WebbApp_for_Notes?style=flat-square&label=commit&color=312e81) |
+| [WebbApp for Notes](https://github.com/ProfitCoder/WebbApp_for_Notes) | ![Estrellas](https://img.shields.io/github/stars/ProfitCoder/WebbApp_for_Notes?style=flat-square&label=%E2%98%85&color=7c3aed) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/WebbApp_for_Notes?style=flat-square&label=forks&color=0891b2) | ![Último commit](https://img.shields.io/github/last-commit/ProfitCoder/WebbApp_for_Notes?style=flat-square&label=commit&color=312e81) |
 | [LemonSqueezer](https://github.com/ProfitCoder/LemonSqueezer) | ![Estrellas](https://img.shields.io/github/stars/ProfitCoder/LemonSqueezer?style=flat-square&label=%E2%98%85&color=7c3aed) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/LemonSqueezer?style=flat-square&label=forks&color=0891b2) | ![Último commit](https://img.shields.io/github/last-commit/ProfitCoder/LemonSqueezer?style=flat-square&label=commit&color=312e81) |
-| [HackatonGameJS](https://github.com/ProfitCoder/HackatonGameJS) | ![Estrellas](https://img.shields.io/github/stars/ProfitCoder/HackatonGameJS?style=flat-square&label=%E2%98%85&color=7c3aed) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/HackatonGameJS?style=flat-square&label=forks&color=0891b2) | ![Último commit](https://img.shields.io/github/last-commit/ProfitCoder/HackatonGameJS?style=flat-square&label=commit&color=312e81) |
+| [Code Runner](https://github.com/ProfitCoder/HackatonGameJS) | ![Estrellas](https://img.shields.io/github/stars/ProfitCoder/HackatonGameJS?style=flat-square&label=%E2%98%85&color=7c3aed) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/HackatonGameJS?style=flat-square&label=forks&color=0891b2) | ![Último commit](https://img.shields.io/github/last-commit/ProfitCoder/HackatonGameJS?style=flat-square&label=commit&color=312e81) |
 | [VueJS](https://github.com/ProfitCoder/VueJS) | ![Estrellas](https://img.shields.io/github/stars/ProfitCoder/VueJS?style=flat-square&label=%E2%98%85&color=7c3aed) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/VueJS?style=flat-square&label=forks&color=0891b2) | ![Último commit](https://img.shields.io/github/last-commit/ProfitCoder/VueJS?style=flat-square&label=commit&color=312e81) |
 | [JScript](https://github.com/ProfitCoder/JScript) | ![Estrellas](https://img.shields.io/github/stars/ProfitCoder/JScript?style=flat-square&label=%E2%98%85&color=7c3aed) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/JScript?style=flat-square&label=forks&color=0891b2) | ![Último commit](https://img.shields.io/github/last-commit/ProfitCoder/JScript?style=flat-square&label=commit&color=312e81) |
 | [PHP](https://github.com/ProfitCoder/PHP) | ![Estrellas](https://img.shields.io/github/stars/ProfitCoder/PHP?style=flat-square&label=%E2%98%85&color=7c3aed) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/PHP?style=flat-square&label=forks&color=0891b2) | ![Último commit](https://img.shields.io/github/last-commit/ProfitCoder/PHP?style=flat-square&label=commit&color=312e81) |
