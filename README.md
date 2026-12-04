@@ -281,28 +281,42 @@ I have participated in projects alongside other developers, contributing to code
 
 <div align="center">
 
-  <a href="https://github.com/ProfitCoder">
-    <img width="80" src="https://github.com/ProfitCoder.png" alt="ProfitCoder" />
-  </a>
+  <table>
+    <tr>
+      <td align="center" width="160">
+        <a href="https://github.com/ProfitCoder">
+          <img src="https://github.com/ProfitCoder.png?size=120" width="120" height="120" alt="ProfitCoder" />
+          <br>
+          <strong>ProfitCoder</strong>
+        </a>
+        <br>
+        <sub>Developer</sub>
+      </td>
+      <td align="center" width="160">
+        <a href="https://github.com/ZaneDevv">
+          <img src="https://github.com/ZaneDevv.png?size=120" width="120" height="120" alt="ZaneDevv" />
+          <br>
+          <strong>ZaneDevv</strong>
+        </a>
+        <br>
+        <sub>Developer</sub>
+      </td>
+      <td align="center" width="160">
+        <a href="https://github.com/Vimobo">
+          <img src="https://github.com/Vimobo.png?size=120" width="120" height="120" alt="Vimobo" />
+          <br>
+          <strong>Vimobo</strong>
+        </a>
+        <br>
+        <sub>Developer</sub>
+      </td>
+    </tr>
+  </table>
 
-  <a href="https://github.com/ZaneDevv">
-    <img width="80" src="https://github.com/ZaneDevv.png" alt="ZaneDevv" />
-  </a>
-
-  <a href="https://github.com/Vimobo">
-    <img width="80" src="https://github.com/Vimobo.png" alt="Vimobo" />
-  </a>
-
-  <br><br>
-
-  <a href="https://github.com/ProfitCoder">ProfitCoder</a> ·
-  <a href="https://github.com/ZaneDevv">ZaneDevv</a> ·
-  <a href="https://github.com/Vimobo">Vimobo</a>
-
-  <br><br>
+  <br>
 
   <a href="https://github.com/ProfitCoder/LemonSqueezer">
-    <img src="https://img.shields.io/badge/Team_Project-LemonSqueezer-6366F1?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="LemonSqueezer team project" />
+    <img src="https://img.shields.io/badge/Team_Project-LemonSqueezer-6366F1?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team Project" />
   </a>
 
 </div>
