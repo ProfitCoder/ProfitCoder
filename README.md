@@ -4,14 +4,27 @@
 -->
 
 <div align="center">
-  <img src="./profitcoder-header.gif" width="100%" alt="ProfitCoder Animated Header" />
-</div>
+
+  <!-- Animated Profile Banner -->
+
+  <img
+    src="./profitcoder-header.gif"
+    width="100%"
+    alt="ProfitCoder Animated Header"
+  />
 
   <br><br>
 
-  <strong>Building digital solutions, one project at a time.</strong>
+  <!-- Typing Animation -->
 
-  <br><br>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&height=50&lines=Building+web+applications;Learning+by+building;Exploring+new+technologies;Turning+ideas+into+code;Connecting+technology+and+finance"
+    alt="Developer typing animation"
+  />
+
+  <br>
+
+  <!-- Social Links -->
 
   <a href="https://www.linkedin.com/in/pablo-manuel-fern%C3%A1ndez-velazquez-715169385/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -22,12 +35,14 @@
   </a>
 
   <a href="https://github.com/ProfitCoder?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_Projects-514CC5?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" />
+    <img src="https://img.shields.io/badge/Repositories-514CC5?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
 
   <img src="https://komarev.com/ghpvc/?username=ProfitCoder&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile views" />
 
   <br><br>
+
+  <!-- Navigation Menu -->
 
   <sub>
     <a href="#about-me">About Me</a> &nbsp;·&nbsp;
