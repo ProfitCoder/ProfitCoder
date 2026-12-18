@@ -79,94 +79,30 @@ My goal is to continue growing as a developer, gain professional experience, and
 
 ## Featured Projects
 
-<details open>
-<summary><strong>Web Applications</strong></summary>
+### Web Applications
 
-**MovieFlix**
+| Project | Description | Technologies | Links |
+| :--- | :--- | :--- | :---: |
+| **MovieFlix** | Movie search application powered by the OMDb API, featuring dynamic search and a responsive interface. | JavaScript, HTML, CSS, REST API | [Source Code](https://github.com/ProfitCoder/MovieFlix) |
+| **WebbApp for Notes** | Interactive note-taking application with draggable notes, persistent storage, and Cloud Firestore integration. | JavaScript, Firebase, HTML, CSS | [Source Code](https://github.com/ProfitCoder/WebbApp_for_Notes) · [Live Demo](https://profitcoder.github.io/WebbApp_for_Notes/) |
+| **Store Demo** | Product catalogue featuring filters, search functionality, a demonstration shopping cart, and deployment documentation. | JavaScript, Apache, Ubuntu | [Source Code](https://github.com/ProfitCoder/Tienda_Despliegue) |
+| **Grupo Compulsa S.L.** | Corporate website developed and published to showcase the company's services. | Web Development | [Website](https://compulsa.es/) |
 
-Movie search application powered by the OMDb API, featuring dynamic search and a responsive interface.
+### Game Development
 
-`JavaScript, HTML, CSS, REST API`
+| Project | Description | Technologies | Links |
+| :--- | :--- | :--- | :---: |
+| **LemonSqueezer** | Incremental pixel-art game featuring upgrades and automated production mechanics. Developed collaboratively with Equipo Limón. | JavaScript, HTML, CSS | [Source Code](https://github.com/ProfitCoder/LemonSqueezer) · [Play](https://profitcoder.github.io/LemonSqueezer/) |
+| **Code Runner** | Browser-based arcade game featuring progressive difficulty, combos, touch controls, and local high-score storage. | JavaScript, HTML, CSS | [Source Code](https://github.com/ProfitCoder/HackatonGameJS) · [Play](https://profitcoder.github.io/HackatonGameJS/) |
 
-[Source Code](https://github.com/ProfitCoder/MovieFlix)
+### Artificial Intelligence & Automation
 
----
-
-**WebbApp for Notes**
-
-Interactive note-taking application with draggable notes, persistent storage, and Cloud Firestore integration.
-
-`JavaScript, Firebase, HTML, CSS`
-
-[Source Code](https://github.com/ProfitCoder/WebbApp_for_Notes) · [Live Demo](https://profitcoder.github.io/WebbApp_for_Notes/)
-
----
-
-**Store Demo**
-
-Product catalogue featuring filters, search functionality, a demonstration shopping cart, and deployment documentation.
-
-`JavaScript, Apache, Ubuntu`
-
-[Source Code](https://github.com/ProfitCoder/Tienda_Despliegue)
-
----
-
-**Grupo Compulsa S.L.**
-
-Corporate website developed and published to showcase the company's services.
-
-`Web Development`
-
-[Website](https://compulsa.es/)
-
-</details>
-
-<details>
-<summary><strong>Game Development</strong></summary>
-
-**LemonSqueezer**
-
-Incremental pixel-art game featuring upgrades and automated production mechanics. Developed collaboratively with Equipo Limón.
-
-`JavaScript, HTML, CSS`
-
-[Source Code](https://github.com/ProfitCoder/LemonSqueezer) · [Play](https://profitcoder.github.io/LemonSqueezer/)
-
----
-
-**Code Runner**
-
-Browser-based arcade game featuring progressive difficulty, combos, touch controls, and local high-score storage.
-
-`JavaScript, HTML, CSS`
-
-[Source Code](https://github.com/ProfitCoder/HackatonGameJS) · [Play](https://profitcoder.github.io/HackatonGameJS/)
-
-</details>
-
-<details>
-<summary><strong>Artificial Intelligence & Automation</strong></summary>
-
-**AI Lab**
-
-Collection of AI prompts, technical resources, documentation, tools, and experiments.
-
-[Repository](https://github.com/ProfitCoder/ChatGPT)
-
----
-
-**Bank Reconciliation Tool**
-
-Python-based tool designed to automate financial transaction comparisons and identify ambiguous matches for manual review.
-
-[Repository](https://github.com/ProfitCoder/ChatGPT)
-
-</details>
+| Project | Description | Links |
+| :--- | :--- | :---: |
+| **AI Lab** | Collection of AI prompts, technical resources, documentation, tools, and experiments. | [Repository](https://github.com/ProfitCoder/ChatGPT) |
+| **Bank Reconciliation Tool** | Python-based tool designed to automate financial transaction comparisons and identify ambiguous matches for manual review. | [Repository](https://github.com/ProfitCoder/ChatGPT) |
 
 <div align="center">
-
-  <br>
 
   <a href="https://github.com/ProfitCoder?tab=repositories">
     <img src="https://img.shields.io/badge/Explore_All_Projects-312E81?style=for-the-badge&logo=github&logoColor=white" alt="Explore all projects" />
@@ -217,77 +153,47 @@ Python-based tool designed to automate financial transaction comparisons and ide
 
 </div>
 
-<details>
-<summary><strong>Explore technical knowledge by area</strong></summary>
-
 ### Technical Knowledge
 
-- **Frontend Development** — HTML5, CSS3, JavaScript, DOM manipulation, responsive design, forms, validation, Fetch API, Vue 3, and Vite.
-- **Backend Development** — PHP, Java, object-oriented programming, MVC architecture, session management, and data processing.
-- **Database Management** — MySQL, SQL, Oracle PL/SQL, Cloud Firestore, relational databases, queries, and data persistence.
-- **Automation** — Python, data processing, spreadsheet automation, and productivity tools.
-- **Version Control** — Git, GitHub, repository management, branching, and collaborative development.
-- **Deployment** — Apache2, Ubuntu Server, Docker, VirtualBox, GitHub Pages, and GitHub Actions fundamentals.
-- **Documentation** — Markdown, technical documentation, and software project organisation.
-
-</details>
+| Area | Skills & Knowledge |
+| :--- | :--- |
+| **Frontend Development** | HTML5, CSS3, JavaScript, DOM manipulation, responsive design, forms, validation, Fetch API, Vue 3, and Vite. |
+| **Backend Development** | PHP, Java, object-oriented programming, MVC architecture, session management, and data processing. |
+| **Database Management** | MySQL, SQL, Oracle PL/SQL, Cloud Firestore, relational databases, queries, and data persistence. |
+| **Automation** | Python, data processing, spreadsheet automation, and productivity tools. |
+| **Version Control** | Git, GitHub, repository management, branching, and collaborative development. |
+| **Deployment** | Apache2, Ubuntu Server, Docker, VirtualBox, GitHub Pages, and GitHub Actions fundamentals. |
+| **Documentation** | Markdown, technical documentation, and software project organisation. |
 
 ---
 
 ## Repositories
 
-<details open>
-<summary><strong>Development & Learning</strong></summary>
+### Development & Learning
 
-- **[JScript](https://github.com/ProfitCoder/JScript)** — JavaScript exercises, projects, and technical documentation.
+| Repository | Description | Technology |
+| :--- | :--- | :---: |
+| [JScript](https://github.com/ProfitCoder/JScript) | JavaScript exercises, projects, and technical documentation. | ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) |
+| [VueJS](https://github.com/ProfitCoder/VueJS) | Vue 3 exercises covering components, reactivity, and dynamic rendering. | ![Vue](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D) |
+| [PHP](https://github.com/ProfitCoder/PHP) | Backend development exercises and academic PHP projects. | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) |
+| [Java](https://github.com/ProfitCoder/Java) | Object-oriented programming, data structures, and programming exercises. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| [HTML](https://github.com/ProfitCoder/HTML) | Web page structure and HTML development exercises. | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) |
+| [CSS](https://github.com/ProfitCoder/CSS) | Web design, styling, animations, and responsive layouts. | ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
+| [DataBases](https://github.com/ProfitCoder/DataBases) | SQL queries, database exercises, and relational database design. | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| [JSON](https://github.com/ProfitCoder/JSON) | Data manipulation and storage using JSON. | ![JSON](https://img.shields.io/badge/JSON-292929?style=flat-square&logo=json&logoColor=white) |
 
-  ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+### Additional Repositories & Resources
 
-- **[VueJS](https://github.com/ProfitCoder/VueJS)** — Vue 3 exercises covering components, reactivity, and dynamic rendering.
-
-  ![Vue](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
-
-- **[PHP](https://github.com/ProfitCoder/PHP)** — Backend development exercises and academic PHP projects.
-
-  ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-- **[Java](https://github.com/ProfitCoder/Java)** — Object-oriented programming, data structures, and programming exercises.
-
-  ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-- **[HTML](https://github.com/ProfitCoder/HTML)** — Web page structure and HTML development exercises.
-
-  ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-
-- **[CSS](https://github.com/ProfitCoder/CSS)** — Web design, styling, animations, and responsive layouts.
-
-  ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-
-- **[DataBases](https://github.com/ProfitCoder/DataBases)** — SQL queries, database exercises, and relational database design.
-
-  ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-- **[JSON](https://github.com/ProfitCoder/JSON)** — Data manipulation and storage using JSON.
-
-  ![JSON](https://img.shields.io/badge/JSON-292929?style=flat-square&logo=json&logoColor=white)
-
-</details>
-
-<details>
-<summary><strong>Explore more repositories and resources</strong></summary>
-
-<br>
-
-- [Sessions_PHP](https://github.com/ProfitCoder/Sessions_PHP) — PHP session management and security fundamentals.
-- [Exam_PHP_November](https://github.com/ProfitCoder/Exam_PHP_November) — Academic backend development practice using PHP.
-- [OrientationPhoneJS](https://github.com/ProfitCoder/OrientationPhoneJS) — JavaScript experiments with mobile device orientation.
-- [GIT](https://github.com/ProfitCoder/GIT) — Git version control exercises and documentation.
-- [MarkDown](https://github.com/ProfitCoder/MarkDown) — Markdown learning resources and technical documentation.
-- [DevelopmentEnvironment](https://github.com/ProfitCoder/DevelopmentEnvironment) — Software development environment resources.
-- [ChatGPT](https://github.com/ProfitCoder/ChatGPT) — Artificial intelligence, prompts, tools, and experiments.
-- [ProfitCoder](https://github.com/ProfitCoder/ProfitCoder) — GitHub profile presentation and configuration.
-
-</details>
+| Repository | Description |
+| :--- | :--- |
+| [Sessions_PHP](https://github.com/ProfitCoder/Sessions_PHP) | PHP session management and security fundamentals. |
+| [Exam_PHP_November](https://github.com/ProfitCoder/Exam_PHP_November) | Academic backend development practice using PHP. |
+| [OrientationPhoneJS](https://github.com/ProfitCoder/OrientationPhoneJS) | JavaScript experiments with mobile device orientation. |
+| [GIT](https://github.com/ProfitCoder/GIT) | Git version control exercises and documentation. |
+| [MarkDown](https://github.com/ProfitCoder/MarkDown) | Markdown learning resources and technical documentation. |
+| [DevelopmentEnvironment](https://github.com/ProfitCoder/DevelopmentEnvironment) | Software development environment resources. |
+| [ChatGPT](https://github.com/ProfitCoder/ChatGPT) | Artificial intelligence, prompts, tools, and experiments. |
+| [ProfitCoder](https://github.com/ProfitCoder/ProfitCoder) | GitHub profile presentation and configuration. |
 
 <div align="center">
 
@@ -325,57 +231,68 @@ Python-based tool designed to automate financial transaction comparisons and ide
 
   <h3>Contribution Activity</h3>
 
-  <a href="https://github.com/ProfitCoder">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ProfitCoder&theme=github" />
     <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ProfitCoder&theme=tokyonight" alt="GitHub contribution activity" />
-  </a>
+  </picture>
 
   <br><br>
 
-  <!-- Interactive Statistics -->
+  <!-- Recent Activity Graph -->
 
-  <details>
-    <summary><strong>Development Statistics</strong></summary>
+  <h3>Recent Activity · Last 31 Days</h3>
 
-    <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ProfitCoder&amp;bg_color=FFFFFF&amp;color=33465C&amp;line=0369A1&amp;point=514CC5&amp;area=true&amp;hide_border=true&amp;days=31&amp;hide_title=true" />
+    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ProfitCoder&amp;bg_color=1A1B27&amp;color=B7C7DA&amp;line=38BDF8&amp;point=9995FF&amp;area=true&amp;hide_border=true&amp;days=31&amp;hide_title=true" alt="Recent GitHub contribution activity by day" />
+  </picture>
 
-    <img width="480" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ProfitCoder&theme=tokyonight" alt="GitHub statistics" />
+  <br><br>
 
-    <br><br>
+  <!-- Development Statistics -->
 
-    <img width="480" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ProfitCoder&theme=tokyonight&utcOffset=1" alt="Development activity by hour" />
+  <h3>Development Statistics</h3>
 
-    <br>
-  </details>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ProfitCoder&theme=github" />
+    <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ProfitCoder&theme=tokyonight" alt="GitHub statistics" />
+  </picture>
 
-  <br>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ProfitCoder&theme=github&utcOffset=1" />
+    <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ProfitCoder&theme=tokyonight&utcOffset=1" alt="Development activity by hour" />
+  </picture>
 
-  <details>
-    <summary><strong>Programming Language Distribution</strong></summary>
+  <br><br>
 
-    <br><br>
+  <!-- Programming Language Distribution -->
 
-    <img width="480" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ProfitCoder&theme=tokyonight" alt="Programming languages by repository" />
+  <h3>Programming Language Distribution</h3>
 
-    <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ProfitCoder&theme=github" />
+    <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ProfitCoder&theme=tokyonight" alt="Programming languages by repository" />
+  </picture>
 
-    <img width="480" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ProfitCoder&theme=tokyonight" alt="Programming languages by commits" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ProfitCoder&theme=github" />
+    <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ProfitCoder&theme=tokyonight" alt="Programming languages by commits" />
+  </picture>
 
-    <br>
-  </details>
+  <br><br>
 
-  <br>
+  <!-- Contribution Streak -->
 
-  <details>
-    <summary><strong>Contribution Streak</strong></summary>
+  <h3>Contribution Streak</h3>
 
-    <br><br>
-
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ProfitCoder&theme=default&hide_border=true&locale=en" />
     <img width="98%" src="https://streak-stats.demolab.com?user=ProfitCoder&theme=tokyonight&hide_border=true&locale=en" alt="GitHub contribution streak" />
+  </picture>
 
-    <br>
-  </details>
+  <br><br>
 
-  <br>
+  <!-- Full Contribution History -->
 
   <a href="https://github.com/ProfitCoder#js-contribution-activity-description">
     <img src="https://img.shields.io/badge/View_Contribution_History-312E81?style=for-the-badge&logo=github&logoColor=white" alt="View contribution history" />
@@ -387,38 +304,18 @@ Python-based tool designed to automate financial transaction comparisons and ide
 
 ## Repository Statistics
 
-<details>
-<summary><strong>View repository metrics</strong></summary>
-
-**[MovieFlix](https://github.com/ProfitCoder/MovieFlix)**
-
-![Stars](https://img.shields.io/github/stars/ProfitCoder/MovieFlix?style=flat-square&color=6366F1&label=stars) ![Forks](https://img.shields.io/github/forks/ProfitCoder/MovieFlix?style=flat-square&color=0891B2) ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/MovieFlix?style=flat-square&color=312E81)
-
-**[WebbApp for Notes](https://github.com/ProfitCoder/WebbApp_for_Notes)**
-
-![Stars](https://img.shields.io/github/stars/ProfitCoder/WebbApp_for_Notes?style=flat-square&color=6366F1&label=stars) ![Forks](https://img.shields.io/github/forks/ProfitCoder/WebbApp_for_Notes?style=flat-square&color=0891B2) ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/WebbApp_for_Notes?style=flat-square&color=312E81)
-
-**[LemonSqueezer](https://github.com/ProfitCoder/LemonSqueezer)**
-
-![Stars](https://img.shields.io/github/stars/ProfitCoder/LemonSqueezer?style=flat-square&color=6366F1&label=stars) ![Forks](https://img.shields.io/github/forks/ProfitCoder/LemonSqueezer?style=flat-square&color=0891B2) ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/LemonSqueezer?style=flat-square&color=312E81)
-
-**[Code Runner](https://github.com/ProfitCoder/HackatonGameJS)**
-
-![Stars](https://img.shields.io/github/stars/ProfitCoder/HackatonGameJS?style=flat-square&color=6366F1&label=stars) ![Forks](https://img.shields.io/github/forks/ProfitCoder/HackatonGameJS?style=flat-square&color=0891B2) ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/HackatonGameJS?style=flat-square&color=312E81)
-
-**[VueJS](https://github.com/ProfitCoder/VueJS)**
-
-![Stars](https://img.shields.io/github/stars/ProfitCoder/VueJS?style=flat-square&color=6366F1&label=stars) ![Forks](https://img.shields.io/github/forks/ProfitCoder/VueJS?style=flat-square&color=0891B2) ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/VueJS?style=flat-square&color=312E81)
-
-**[JScript](https://github.com/ProfitCoder/JScript)**
-
-![Stars](https://img.shields.io/github/stars/ProfitCoder/JScript?style=flat-square&color=6366F1&label=stars) ![Forks](https://img.shields.io/github/forks/ProfitCoder/JScript?style=flat-square&color=0891B2) ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/JScript?style=flat-square&color=312E81)
-
-**[PHP](https://github.com/ProfitCoder/PHP)**
-
-![Stars](https://img.shields.io/github/stars/ProfitCoder/PHP?style=flat-square&color=6366F1&label=stars) ![Forks](https://img.shields.io/github/forks/ProfitCoder/PHP?style=flat-square&color=0891B2) ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/PHP?style=flat-square&color=312E81)
-
-</details>
+| Repository | Stars | Forks | Latest Commit |
+| :--- | :---: | :---: | :---: |
+| [MovieFlix](https://github.com/ProfitCoder/MovieFlix) | ![Stars](https://img.shields.io/github/stars/ProfitCoder/MovieFlix?style=flat-square&color=6366F1&label=stars) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/MovieFlix?style=flat-square&color=0891B2) | ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/MovieFlix?style=flat-square&color=312E81) |
+| [WebbApp for Notes](https://github.com/ProfitCoder/WebbApp_for_Notes) | ![Stars](https://img.shields.io/github/stars/ProfitCoder/WebbApp_for_Notes?style=flat-square&color=6366F1&label=stars) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/WebbApp_for_Notes?style=flat-square&color=0891B2) | ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/WebbApp_for_Notes?style=flat-square&color=312E81) |
+| [LemonSqueezer](https://github.com/ProfitCoder/LemonSqueezer) | ![Stars](https://img.shields.io/github/stars/ProfitCoder/LemonSqueezer?style=flat-square&color=6366F1&label=stars) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/LemonSqueezer?style=flat-square&color=0891B2) | ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/LemonSqueezer?style=flat-square&color=312E81) |
+| [Code Runner](https://github.com/ProfitCoder/HackatonGameJS) | ![Stars](https://img.shields.io/github/stars/ProfitCoder/HackatonGameJS?style=flat-square&color=6366F1&label=stars) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/HackatonGameJS?style=flat-square&color=0891B2) | ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/HackatonGameJS?style=flat-square&color=312E81) |
+| [VueJS](https://github.com/ProfitCoder/VueJS) | ![Stars](https://img.shields.io/github/stars/ProfitCoder/VueJS?style=flat-square&color=6366F1&label=stars) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/VueJS?style=flat-square&color=0891B2) | ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/VueJS?style=flat-square&color=312E81) |
+| [JScript](https://github.com/ProfitCoder/JScript) | ![Stars](https://img.shields.io/github/stars/ProfitCoder/JScript?style=flat-square&color=6366F1&label=stars) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/JScript?style=flat-square&color=0891B2) | ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/JScript?style=flat-square&color=312E81) |
+| [PHP](https://github.com/ProfitCoder/PHP) | ![Stars](https://img.shields.io/github/stars/ProfitCoder/PHP?style=flat-square&color=6366F1&label=stars) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/PHP?style=flat-square&color=0891B2) | ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/PHP?style=flat-square&color=312E81) |
+| [Store Demo](https://github.com/ProfitCoder/Tienda_Despliegue) | ![Stars](https://img.shields.io/github/stars/ProfitCoder/Tienda_Despliegue?style=flat-square&color=6366F1&label=stars) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/Tienda_Despliegue?style=flat-square&color=0891B2) | ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/Tienda_Despliegue?style=flat-square&color=312E81) |
+| [Java](https://github.com/ProfitCoder/Java) | ![Stars](https://img.shields.io/github/stars/ProfitCoder/Java?style=flat-square&color=6366F1&label=stars) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/Java?style=flat-square&color=0891B2) | ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/Java?style=flat-square&color=312E81) |
+| [DataBases](https://github.com/ProfitCoder/DataBases) | ![Stars](https://img.shields.io/github/stars/ProfitCoder/DataBases?style=flat-square&color=6366F1&label=stars) | ![Forks](https://img.shields.io/github/forks/ProfitCoder/DataBases?style=flat-square&color=0891B2) | ![Commit](https://img.shields.io/github/last-commit/ProfitCoder/DataBases?style=flat-square&color=312E81) |
 
 ---
 
@@ -432,29 +329,39 @@ I have participated in projects alongside other developers, contributing to code
 
 <div align="center">
 
-  <p>
-    <a href="https://github.com/ProfitCoder">
-      <img src="https://github.com/ProfitCoder.png?size=120" width="88" height="88" alt="ProfitCoder" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/ZaneDevv">
-      <img src="https://github.com/ZaneDevv.png?size=120" width="88" height="88" alt="ZaneDevv" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/Vimobo">
-      <img src="https://github.com/Vimobo.png?size=120" width="88" height="88" alt="Vimobo" />
-    </a>
-  </p>
+  <table>
+    <tr>
+      <td align="center" width="160">
+        <a href="https://github.com/ProfitCoder">
+          <img src="https://github.com/ProfitCoder.png?size=120" width="120" height="120" alt="ProfitCoder" />
+          <br>
+          <strong>ProfitCoder</strong>
+        </a>
+        <br>
+        <sub>Developer</sub>
+      </td>
+      <td align="center" width="160">
+        <a href="https://github.com/ZaneDevv">
+          <img src="https://github.com/ZaneDevv.png?size=120" width="120" height="120" alt="ZaneDevv" />
+          <br>
+          <strong>ZaneDevv</strong>
+        </a>
+        <br>
+        <sub>Developer</sub>
+      </td>
+      <td align="center" width="160">
+        <a href="https://github.com/Vimobo">
+          <img src="https://github.com/Vimobo.png?size=120" width="120" height="120" alt="Vimobo" />
+          <br>
+          <strong>Vimobo</strong>
+        </a>
+        <br>
+        <sub>Developer</sub>
+      </td>
+    </tr>
+  </table>
 
-  <p>
-    <a href="https://github.com/ProfitCoder"><strong>ProfitCoder</strong></a> ·
-    <a href="https://github.com/ZaneDevv"><strong>ZaneDevv</strong></a> ·
-    <a href="https://github.com/Vimobo"><strong>Vimobo</strong></a>
-  </p>
-
-  <sub>Developers · Equipo Limón</sub>
-
-  <br><br>
+  <br>
 
   <a href="https://github.com/ProfitCoder/LemonSqueezer">
     <img src="https://img.shields.io/badge/Team_Project-LemonSqueezer-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Team Project" />
@@ -466,9 +373,6 @@ I have participated in projects alongside other developers, contributing to code
 
 ## Professional Roadmap
 
-<details>
-<summary><strong>View completed milestones</strong></summary>
-
 ### Completed Milestones
 
 - [x] Develop and publish web applications.
@@ -477,8 +381,6 @@ I have participated in projects alongside other developers, contributing to code
 - [x] Participate in collaborative software projects.
 - [x] Deploy applications on web servers.
 - [x] Create and maintain technical documentation.
-
-</details>
 
 ### Future Objectives
 
