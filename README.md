@@ -4,45 +4,39 @@
 -->
 
 <div align="center">
-
-  <img width="100" src="https://github.com/ProfitCoder.png" alt="ProfitCoder" />
-
-  <h1>Pablo Manuel Fernández Velázquez</h1>
-
-  <p>
-    <strong>Web Development · Software Development · Technology & Finance</strong>
-  </p>
-
-  <p>
-    Granada, Spain · Second-year Web Application Development Student (DAW)
-  </p>
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3000&amp;pause=1200&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=50&amp;lines=Building+web+applications;Learning+by+building;Exploring+new+technologies;Turning+ideas+into+code;Connecting+technology+and+finance" alt="Developer typing animation" />
-
-  <br>
-
-  <a href="https://www.linkedin.com/in/pablo-manuel-fern%C3%A1ndez-velazquez-715169385/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
-  </a>
-
-  <a href="https://github.com/ProfitCoder">
-    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  </a>
-
-  <a href="https://github.com/ProfitCoder?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-312E81?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" />
-  </a>
-
-  <img src="https://komarev.com/ghpvc/?username=ProfitCoder&amp;style=for-the-badge&amp;color=0891B2&amp;label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="./profitcoder-header.gif" width="100%" alt="ProfitCoder Animated Header" />
+</div>
 
   <br><br>
 
-  <a href="#about-me">About Me</a> ·
-  <a href="#featured-projects">Projects</a> ·
-  <a href="#technology-stack">Technologies</a> ·
-  <a href="#repositories">Repositories</a> ·
-  <a href="#github-activity">Statistics</a> ·
-  <a href="#contact">Contact</a>
+  <strong>Building digital solutions, one project at a time.</strong>
+
+  <br><br>
+
+  <a href="https://www.linkedin.com/in/pablo-manuel-fern%C3%A1ndez-velazquez-715169385/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <a href="https://github.com/ProfitCoder">
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+
+  <a href="https://github.com/ProfitCoder?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_Projects-514CC5?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" />
+  </a>
+
+  <img src="https://komarev.com/ghpvc/?username=ProfitCoder&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile views" />
+
+  <br><br>
+
+  <sub>
+    <a href="#about-me">About Me</a> &nbsp;·&nbsp;
+    <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+    <a href="#technology-stack">Technologies</a> &nbsp;·&nbsp;
+    <a href="#repositories">Repositories</a> &nbsp;·&nbsp;
+    <a href="#github-activity">Statistics</a> &nbsp;·&nbsp;
+    <a href="#contact">Contact</a>
+  </sub>
 
 </div>
 
@@ -97,7 +91,7 @@ My goal is to continue growing as a developer, gain professional experience, and
 <div align="center">
 
   <a href="https://github.com/ProfitCoder?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Projects-312E81?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore all projects" />
+    <img src="https://img.shields.io/badge/Explore_All_Projects-312E81?style=for-the-badge&logo=github&logoColor=white" alt="Explore all projects" />
   </a>
 
 </div>
@@ -110,23 +104,23 @@ My goal is to continue growing as a developer, gain professional experience, and
 
   <h3>Frontend Development</h3>
 
-  <img src="https://skillicons.dev/icons?i=html,css,js,vue,vite&amp;theme=dark" alt="Frontend technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,vue,vite&theme=dark" alt="Frontend technologies" />
 
   <h3>Backend & Programming Languages</h3>
 
-  <img src="https://skillicons.dev/icons?i=java,php,python&amp;theme=dark" alt="Backend technologies" />
+  <img src="https://skillicons.dev/icons?i=java,php,python&theme=dark" alt="Backend technologies" />
 
   <h3>Databases & Cloud Services</h3>
 
-  <img src="https://skillicons.dev/icons?i=mysql,firebase&amp;theme=dark" alt="Database technologies" />
+  <img src="https://skillicons.dev/icons?i=mysql,firebase&theme=dark" alt="Database technologies" />
 
   <h3>Development Tools & Deployment</h3>
 
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,ubuntu,vscode&amp;theme=dark&amp;perline=7" alt="Development tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,ubuntu,vscode&theme=dark&perline=7" alt="Development tools" />
 
   <h3>Documentation & Design</h3>
 
-  <img src="https://skillicons.dev/icons?i=md,figma&amp;theme=dark" alt="Documentation and design tools" />
+  <img src="https://skillicons.dev/icons?i=md,figma&theme=dark" alt="Documentation and design tools" />
 
 </div>
 
@@ -181,8 +175,8 @@ My goal is to continue growing as a developer, gain professional experience, and
 
   <br>
 
-  <a href="https://github.com/ProfitCoder?tab=repositories&amp;sort=updated">
-    <img src="https://img.shields.io/badge/Recently_Updated_Repositories-0891B2?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Recently updated repositories" />
+  <a href="https://github.com/ProfitCoder?tab=repositories&sort=updated">
+    <img src="https://img.shields.io/badge/Recently_Updated_Repositories-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Recently updated repositories" />
   </a>
 
 </div>
@@ -195,13 +189,13 @@ My goal is to continue growing as a developer, gain professional experience, and
 
   <!-- Profile Metrics -->
 
-  <img src="https://img.shields.io/badge/Public_Repositories-21-38BDF8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Public repositories" />
+  <img src="https://img.shields.io/badge/Public_Repositories-21-38BDF8?style=for-the-badge&logo=github&logoColor=white" alt="Public repositories" />
 
-  <img src="https://img.shields.io/badge/Contributions-962-6366F1?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Contributions" />
+  <img src="https://img.shields.io/badge/Contributions-962-6366F1?style=for-the-badge&logo=git&logoColor=white" alt="Contributions" />
 
-  <img src="https://img.shields.io/github/followers/ProfitCoder?style=for-the-badge&amp;color=0891B2&amp;label=Followers&amp;logo=github" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/followers/ProfitCoder?style=for-the-badge&color=0891B2&label=Followers&logo=github" alt="GitHub followers" />
 
-  <img src="https://img.shields.io/github/stars/ProfitCoder?style=for-the-badge&amp;color=7C3AED&amp;label=Stars&amp;logo=github" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/stars/ProfitCoder?style=for-the-badge&color=7C3AED&label=Stars&logo=github" alt="GitHub stars" />
 
   <br>
 
@@ -214,7 +208,7 @@ My goal is to continue growing as a developer, gain professional experience, and
   <h3>Contribution Activity</h3>
 
   <a href="https://github.com/ProfitCoder">
-    <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ProfitCoder&amp;theme=tokyonight" alt="GitHub contribution activity" />
+    <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ProfitCoder&theme=tokyonight" alt="GitHub contribution activity" />
   </a>
 
   <br><br>
@@ -223,9 +217,9 @@ My goal is to continue growing as a developer, gain professional experience, and
 
   <h3>Development Statistics</h3>
 
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ProfitCoder&amp;theme=tokyonight" alt="GitHub statistics" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ProfitCoder&theme=tokyonight" alt="GitHub statistics" />
 
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ProfitCoder&amp;theme=tokyonight&amp;utcOffset=1" alt="Development activity by hour" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ProfitCoder&theme=tokyonight&utcOffset=1" alt="Development activity by hour" />
 
   <br><br>
 
@@ -233,9 +227,9 @@ My goal is to continue growing as a developer, gain professional experience, and
 
   <h3>Programming Language Distribution</h3>
 
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ProfitCoder&amp;theme=tokyonight" alt="Programming languages by repository" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ProfitCoder&theme=tokyonight" alt="Programming languages by repository" />
 
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ProfitCoder&amp;theme=tokyonight" alt="Programming languages by commits" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ProfitCoder&theme=tokyonight" alt="Programming languages by commits" />
 
   <br><br>
 
@@ -243,14 +237,14 @@ My goal is to continue growing as a developer, gain professional experience, and
 
   <h3>Contribution Streak</h3>
 
-  <img width="98%" src="https://streak-stats.demolab.com?user=ProfitCoder&amp;theme=tokyonight&amp;hide_border=true&amp;locale=en" alt="GitHub contribution streak" />
+  <img width="98%" src="https://streak-stats.demolab.com?user=ProfitCoder&theme=tokyonight&hide_border=true&locale=en" alt="GitHub contribution streak" />
 
   <br><br>
 
   <!-- GitHub Contribution History -->
 
   <a href="https://github.com/ProfitCoder#js-contribution-activity-description">
-    <img src="https://img.shields.io/badge/View_Contribution_History-312E81?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View contribution history" />
+    <img src="https://img.shields.io/badge/View_Contribution_History-312E81?style=for-the-badge&logo=github&logoColor=white" alt="View contribution history" />
   </a>
 
 </div>
@@ -316,7 +310,7 @@ I have participated in projects alongside other developers, contributing to code
   <br>
 
   <a href="https://github.com/ProfitCoder/LemonSqueezer">
-    <img src="https://img.shields.io/badge/Team_Project-LemonSqueezer-6366F1?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team Project" />
+    <img src="https://img.shields.io/badge/Team_Project-LemonSqueezer-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Team Project" />
   </a>
 
 </div>
@@ -358,11 +352,11 @@ I have participated in projects alongside other developers, contributing to code
   </p>
 
   <a href="https://www.linkedin.com/in/pablo-manuel-fern%C3%A1ndez-velazquez-715169385/">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" />
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
 
   <a href="https://github.com/ProfitCoder">
-    <img src="https://img.shields.io/badge/Follow_on_GitHub-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Follow on GitHub" />
+    <img src="https://img.shields.io/badge/Follow_on_GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
   </a>
 
 </div>
@@ -381,6 +375,6 @@ I have participated in projects alongside other developers, contributing to code
     <i>Learning by building. Growing through technology.</i>
   </p>
 
-  <img src="https://img.shields.io/badge/Designed_by-ProfitCoder-312E81?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Designed by ProfitCoder" />
+  <img src="https://img.shields.io/badge/Designed_by-ProfitCoder-312E81?style=flat-square&logo=github&logoColor=white" alt="Designed by ProfitCoder" />
 
 </div>
